@@ -11,6 +11,13 @@ inventory planning, and interactive business intelligence.
 ![Data Analytics](https://img.shields.io/badge/Data_Analytics-Pandas-150458)
 ![Testing](https://img.shields.io/badge/Testing-Pytest-green)
 ![Project](https://img.shields.io/badge/Project-Supply_Chain-blue)
+## Live Application
+
+[![Launch Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://intelligent-inventory-asreh.streamlit.app/)
+
+Explore the interactive forecasting dashboard,
+ABC inventory analysis, replenishment recommendations,
+and what-if inventory simulator directly in your browser.
 ## Project Overview
 
 This system analyzes historical retail transactions to forecast
