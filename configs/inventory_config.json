@@ -1,0 +1,15 @@
+{
+    "forecast_model": "Four-Week Average",
+    "as_of_date": "2011-12-08",
+    "forecast_start": "2011-12-09",
+    "forecast_end": "2011-12-15",
+    "lead_time_days": 7,
+    "lookback_days": 28,
+    "additional_coverage_days": 14,
+    "target_coverage_days": 21,
+    "target_service_level": 0.95,
+    "safety_stock_method": "Empirical forecast error quantile",
+    "inventory_policy": "Reorder Point and Order-Up-To",
+    "inventory_data_source": "Simulated",
+    "products_monitored": 10
+}

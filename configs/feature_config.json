@@ -1,0 +1,62 @@
+{
+    "target": "Demand",
+    "features": [
+        "StockCode",
+        "Year",
+        "Month",
+        "Day",
+        "DayOfWeek",
+        "DayOfYear",
+        "WeekOfYear",
+        "Quarter",
+        "IsWeekend",
+        "IsSaturday",
+        "IsMonthStart",
+        "IsMonthEnd",
+        "TimeIndex",
+        "DayOfWeek_Sin",
+        "DayOfWeek_Cos",
+        "Month_Sin",
+        "Month_Cos",
+        "Lag_1",
+        "Lag_7",
+        "Lag_14",
+        "Lag_28",
+        "Rolling_Mean_7",
+        "Rolling_Std_7",
+        "Rolling_Mean_14",
+        "Rolling_Std_14",
+        "Rolling_Mean_28",
+        "Rolling_Std_28"
+    ],
+    "categorical_features": [
+        "StockCode"
+    ],
+    "selected_products": [
+        "84077",
+        "85099B",
+        "22197",
+        "21212",
+        "85123A",
+        "84879",
+        "21977",
+        "15036",
+        "22616",
+        "22492"
+    ],
+    "lag_periods": [
+        1,
+        7,
+        14,
+        28
+    ],
+    "rolling_windows": [
+        7,
+        14,
+        28
+    ],
+    "validation_start": "2011-10-14",
+    "test_start": "2011-11-11",
+    "forecast_horizon": 1,
+    "evaluation_strategy": "rolling_one_day_ahead"
+}

@@ -1,0 +1,23 @@
+{
+    "daily_model": "XGBoost Tuned",
+    "daily_model_file": "daily_xgboost.joblib",
+    "daily_horizon": 1,
+    "inventory_model": "Four-Week Average",
+    "inventory_lookback_days": 28,
+    "lead_time_days": 7,
+    "selected_products": [
+        "84077",
+        "85099B",
+        "22197",
+        "21212",
+        "85123A",
+        "84879",
+        "21977",
+        "15036",
+        "22616",
+        "22492"
+    ],
+    "training_end": "2011-11-10",
+    "daily_test_wape": 72.83,
+    "inventory_test_wape": 42.09
+}

@@ -1,0 +1,8 @@
+Step,Records_Removed,Remaining_Records
+Original Dataset,0,541909
+Remove Duplicates,5268,536641
+Handle Missing Values,0,536641
+Separate Cancellations and Returns,10587,526054
+Remove Confirmed Reversed Orders,2,526052
+Separate Non-Positive Unit Prices,1176,524876
+Separate Non-Product Transactions,2338,522538

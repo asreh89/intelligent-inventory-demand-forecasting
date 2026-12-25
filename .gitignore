@@ -1,0 +1,47 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Raw datasets
+/data/raw/
+
+# Transaction-level processed data
+/data/processed/cleaned_retail.parquet
+/data/processed/returns_cancellations.csv
+/data/processed/reversed_orders.csv
+/data/processed/invalid_prices.csv
+/data/processed/non_product_transactions.csv
+
+# Generated model artifacts
+/models/*.joblib
+/models/*.pkl
+/models/*.pickle
+
+# Temporary files
+*.log
+*.tmp
